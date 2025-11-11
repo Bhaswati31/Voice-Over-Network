@@ -1,1 +1,2 @@
 # Voice-Over-Network
+Voice Over Network is a multi-client walkie-talkie style system using Python. The architecture followed a client-server model, where the server handled multiple clients simultaneously using threading. On the client side, we used PyAudio to capture and play voice streams in real time. We also integrated keyboard controls using pynput to enable a push-to-talk feature. When a client records and sends audio, the server relays it to all other connected clients over TCP sockets, ensuring reliable delivery. 
